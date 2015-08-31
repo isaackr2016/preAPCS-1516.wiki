@@ -1,0 +1,1 @@
+we took a hazing quiz very informational 
